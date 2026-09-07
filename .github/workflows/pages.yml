@@ -1,4 +1,4 @@
-name: Deploy Catholic Bristol to GitHub Pages
+name: Deploy Catholic UK to GitHub Pages
 
 on:
   push:
