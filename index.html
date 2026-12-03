@@ -1,5 +1,63 @@
 <!DOCTYPE html>
-<html lang="la"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Lorem ipsum dolor sit amet."><title>Lorem Ipsum Dolor Sit Amet</title><link rel="stylesheet" href="style.css"></head>
+<html lang="la"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Lorem ipsum dolor sit amet."><title>Lorem Ipsum Dolor Sit Amet</title><meta name="theme-color" content="#F5F2E9"><meta name="catholix-release" content="natural-serenity-r2"><style id="natural-serenity">
+/* Natural Serenity — colour-only design study; original geometry retained. */
+:root{color-scheme:light;--ivory:#F5F2E9;--pale:#D8DFD0;--sage:#82977D;--forest:#3C5949;--ink:#26352C;--paper:#FCFAF5}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:4px 5px;background:var(--ivory);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:12px;min-width:1020px}
+a{color:var(--forest);text-decoration:underline}
+a:visited{color:var(--forest)}
+a:hover{color:var(--ink)}
+a:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+header{display:flex;min-height:97px;border:1px solid var(--sage);background:var(--pale);color:var(--ink);align-items:center}
+.address{width:170px;flex:0 0 170px;padding:5px;font-size:11px;font-weight:bold;line-height:12px}
+.orange{color:var(--forest);font-size:13px}
+.slogan{padding:4px 12px;font-size:25px;font-weight:700;line-height:1.15;max-width:1000px}
+.bluebar{height:11px;margin:3px 0 10px;border-top:2px solid var(--forest);border-bottom:2px solid var(--forest);background:var(--sage)}
+.layout{display:flex;align-items:flex-start;gap:12px}
+.left{flex:0 0 150px;width:150px;padding:0 4px 0 2px}
+.nav{display:block;text-align:center;font-size:12px;font-weight:bold;line-height:14px;padding:3px 2px;min-height:23px;margin-bottom:3px;box-shadow:none;border:1px solid var(--sage);border-radius:5px;color:var(--ink);text-decoration:none;text-shadow:none;background:var(--pale)}
+.nav:visited{color:var(--ink)}
+.nav.major{background:var(--forest);color:var(--ivory);border-color:var(--forest)}
+.nav.home{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.nav:hover{background:var(--forest);color:var(--ivory);border-color:var(--forest)}
+.nav.major:hover,.nav.home:hover{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.side-note{font-size:10px;color:var(--forest);text-align:center}
+.layout main{display:grid;grid-template-columns:220px minmax(610px,1fr);gap:12px;flex:1;min-width:0}
+.middle{width:220px;min-width:0}
+.weld{position:relative;width:100%;height:190px;border:2px solid var(--sage);background:var(--pale)}
+.welding{width:100%;height:100%;object-fit:cover}
+.weld span{position:absolute;bottom:4px;right:3px;font-size:10px;font-weight:bold;color:var(--ivory);background:var(--ink);padding:1px 3px}
+.middle h2{font-size:17px;font-weight:bold;line-height:1.16;margin:8px 0 13px;color:var(--ink)}
+.brandlist{background:var(--pale);padding:5px 4px 4px 1px}
+.brandlist ul{margin:0;padding-left:22px;list-style-type:square}
+.brandlist li{font-size:12px;font-weight:bold;margin:0 0 3px}
+.brandlist a{color:var(--ink)}
+.brandlist a.red{color:var(--forest)}
+.middle p{font-size:11px;font-weight:bold}
+.sidephoto{width:100%;height:140px;object-fit:cover;border:2px solid var(--sage);margin-bottom:5px}
+.right{min-width:0}
+.topphotos{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;max-width:100%;height:163px}
+.topphotos a{overflow:hidden;display:block;border:2px solid var(--sage)}
+.gate{width:100%;height:100%;object-fit:cover;display:block}
+.right form{text-align:right;font-size:10px;margin:1px 2px 1px;height:21px}
+.right input{height:18px;font-size:10px;border:2px solid var(--forest);background:var(--paper);color:var(--ink);padding:0 1px}
+.right button{height:19px;font-size:10px;border:2px solid var(--forest);padding:0 4px;background:var(--forest);color:var(--ivory);cursor:pointer}
+.right button:hover{background:var(--ink);border-color:var(--ink)}
+.copy{padding:2px 4px;background:var(--paper);font-size:11px;font-weight:bold;line-height:1.14}
+.copy p{margin:3px 0 9px}
+.copy a{font-weight:bold}
+.copy .warning{color:var(--forest);margin:2px 0 10px}
+.copy #selected:empty{display:none}
+.copy h1{font-size:20px;margin:3px 0}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}
+.gallery a{display:block;text-align:center;font-size:10px}
+.thumb{width:100%;height:100px;object-fit:cover;border:2px solid var(--sage)}
+.endlinks{text-align:center}
+footer{margin-top:7px;border-top:3px solid var(--sage);text-align:center;padding:6px;font-size:10px;color:var(--ink);background:var(--pale)}
+img{background:var(--pale)}
+
+</style></head>
 <body><div class="page"><header><div class="address"><b class="orange">Lorem Ipsum Dolor Sit Amet</b><br><b>Consectetur Adipiscing Elit</b><br>Ut Labore Et Dolore<br>Magna Aliqua<br>Ut Enim: 000-000-0000<br><a href="#lorem">LoremIpsum@Lorem.invalid</a></div><div class="slogan">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div></header><div class="bluebar"></div>
 <div class="layout"><aside class="left"><a class="nav major home" href="index.html">Lorem Ipsum</a>
 <a class="nav major " href="index.html?l=1#lorem">Dolor Sit Amet</a>
